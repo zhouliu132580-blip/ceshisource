@@ -1,0 +1,5 @@
+{
+  "name": "经营数智测试资源甘特图",
+  "description": "展示经营数智项目的测试资源规划与投入情况，包含资源冲突预警功能。",
+  "requestFramePermissions": []
+}
